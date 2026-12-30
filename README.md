@@ -1,3 +1,25 @@
+# Bacterial-Fungal-Detection
+
+## Overview
+
+Iterative machine-learning experiments for bacterial and fungal classification.
+
+## Repository Structure
+
+Versioned data preparation, feature engineering and model training scripts.
+
+## Getting Started
+
+Inspect the source material and existing instructions. Execution and dependencies have not been independently verified in this documentation review.
+
+## Project Status and Limitations
+
+Historical reported accuracy is not independently verified. Selected scripts require review of augmentation, split isolation and cross-validation leakage before generalization claims can be supported.
+
+## References and Attribution
+
+Original documentation is retained below as historical context, including original credits and reported results.
+
 # Bacterial & Fungal Detection — ML Pipeline (v1 → v85)
 
 ## Key Achievements & Technical Highlights
@@ -328,3 +350,4 @@ A practical structure for strong provenance and reproducible research:
 ├── requirements.txt
 ├── README.md
 └── LICENSE
+
